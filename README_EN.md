@@ -3,7 +3,9 @@
 [日本語](README.md) · [中文](README_ZH.md) · English
 
 
-![Genesis — local desktop preview](docs/images/desktop.jpg)
+[Open the interactive lab](https://lingyang618.github.io/genesis-ai/) · v0.1.0
+
+![Genesis — local training, measured learning curves and controlled experiments](docs/images/project-preview.svg)
 
 ## WHY — Watch learning happen
 

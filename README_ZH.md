@@ -3,7 +3,9 @@
 [日本語](README.md) · 中文 · [English](README_EN.md)
 
 
-![Genesis — local desktop preview](docs/images/desktop.jpg)
+[打开交互演示](https://lingyang618.github.io/genesis-ai/) · v0.1.0
+
+![Genesis — local training, measured learning curves and controlled experiments](docs/images/project-preview.svg)
 
 ## WHY — 看见学习的发生
 

@@ -8,7 +8,9 @@ PyTorchによる実装・3構成×3シードの対照実験・学習過程をた
 約42万パラメータのモデルを通して、実装の正しさと実験の再現性を学びます。
 
 
-![Genesis — local desktop preview](docs/images/desktop.jpg)
+[デモを開く](https://lingyang618.github.io/genesis-ai/) · v0.1.0
+
+![Genesis — local training, measured learning curves and controlled experiments](docs/images/project-preview.svg)
 
 ## WHY — 学習の途中を見たい
 
