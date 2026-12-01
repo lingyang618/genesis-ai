@@ -10,7 +10,7 @@ PyTorchによる実装・3構成×3シードの対照実験・学習過程をた
 
 [デモを開く](https://lingyang618.github.io/genesis-ai/) · v0.1.0
 
-![Genesis — local training, measured learning curves and controlled experiments](docs/images/project-preview.svg)
+![Genesis — local training, measured learning curves and controlled experiments](docs/images/project-preview.jpg)
 
 ## WHY — 学習の途中を見たい
 
@@ -175,3 +175,5 @@ deppeit a to the which the eave
 
 独立したクリーン環境で、依存導入・最小フロー・全9実験の再現を検証済みです。
 [再現結果の実測記録](docs/reproduction.json)：CPU全実験71.0秒、元のMPS群平均との差は最大1.27×10⁻⁶。
+
+[公開環境での確認記録](docs/publication.json) · [公開サイトの画面](docs/images/published.jpg)

@@ -1,0 +1,63 @@
+{
+  "url": "https://lingyang618.github.io/genesis-ai/",
+  "checked_assets": [
+    "index.html",
+    "style.css",
+    "app.js",
+    "mark.svg",
+    "data/manifest.json",
+    "images/desktop.jpg",
+    "images/mobile.jpg",
+    "data/runs/bigram-seed-123.json",
+    "data/runs/bigram-seed-17.json",
+    "data/runs/bigram-seed-42.json",
+    "data/runs/full-seed-123.json",
+    "data/runs/full-seed-17.json",
+    "data/runs/full-seed-42.json",
+    "data/runs/local-seed-123.json",
+    "data/runs/local-seed-17.json",
+    "data/runs/local-seed-42.json",
+    "data/raw/bigram-seed-123.json",
+    "data/raw/bigram-seed-17.json",
+    "data/raw/bigram-seed-42.json",
+    "data/raw/full-seed-123.json",
+    "data/raw/full-seed-17.json",
+    "data/raw/full-seed-42.json",
+    "data/raw/local-seed-123.json",
+    "data/raw/local-seed-17.json",
+    "data/raw/local-seed-42.json"
+  ],
+  "sha256_matches_local": true,
+  "date": "2026-12-01",
+  "repository_url": "https://github.com/lingyang618/genesis-ai",
+  "browser_checks": {
+    "default_language": "ja",
+    "language_switching": [
+      "ja",
+      "zh",
+      "en"
+    ],
+    "desktop_viewport": [
+      1280,
+      900
+    ],
+    "mobile_viewport": [
+      340,
+      800
+    ],
+    "mobile_document_overflow": false,
+    "model_seed_checkpoint_prompt_controls": "passed",
+    "probability_chart": "passed; 8 displayed candidates",
+    "attention_layer_head_query_controls": "passed",
+    "bigram_uniform_label_and_no_attention": "passed",
+    "browser_console_errors_and_warnings": 0
+  },
+  "code_license": "MIT",
+  "release": "v0.1.0",
+  "remaining_limits": [
+    "Single corpus, 3 seeds, short training; no independent test set",
+    "MPS not guaranteed bitwise reproducible",
+    "Physical phones, other browser engines and screen readers not tested",
+    "Fixed exported prompts only; no browser inference"
+  ]
+}

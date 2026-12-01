@@ -5,7 +5,7 @@
 
 [打开交互演示](https://lingyang618.github.io/genesis-ai/) · v0.1.0
 
-![Genesis — local training, measured learning curves and controlled experiments](docs/images/project-preview.svg)
+![Genesis — local training, measured learning curves and controlled experiments](docs/images/project-preview.jpg)
 
 ## WHY — 看见学习的发生
 
@@ -139,3 +139,5 @@ AI代理辅助了设计、实现、测试、文档、UI和独立代码审查，�
 
 独立干净环境的依赖安装、最小流程与完整九组实验均已验证。
 [实测复现记录](docs/reproduction.json)：CPU全实验71.0秒，与原MPS组均值最大差1.27×10⁻⁶。
+
+[公开环境验证记录](docs/publication.json) · [已部署网站截图](docs/images/published.jpg)

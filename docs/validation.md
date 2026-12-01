@@ -98,3 +98,19 @@ objects were scanned without findings. Unreachable objects are not pushed.
 The configured Git author uses a GitHub noreply address. Project code is MIT;
 Shakespeare corpus attribution and upstream MIT declaration remain explicit.
 No third-party model implementation, dependency wheels or fonts are vendored.
+
+## Public deployment verification
+
+The new repository is public at https://github.com/lingyang618/genesis-ai with
+MIT code licensing, Japanese description, eight relevant topics and a real
+measured-curve project preview. GitHub Pages is served from `main:/docs` at
+https://lingyang618.github.io/genesis-ai/ with HTTPS enforced.
+
+The public site was actually visited in a browser. Initial display was Japanese;
+JA/ZH/EN switching, model/seed/checkpoint/prompt selection, prediction bars,
+attention layer/head/query and Bigram's uniform/no-attention states worked.
+At 340px width every language kept document width equal to viewport width.
+Desktop 1280×900 was also inspected. Console warnings/errors were empty.
+Twenty-five core deployed resources, including all nine run payloads and nine
+raw records, were downloaded and matched local SHA-256 checksums exactly.
+See `publication.json` and `images/published.jpg`.

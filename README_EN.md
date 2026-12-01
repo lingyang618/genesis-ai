@@ -5,7 +5,7 @@
 
 [Open the interactive lab](https://lingyang618.github.io/genesis-ai/) · v0.1.0
 
-![Genesis — local training, measured learning curves and controlled experiments](docs/images/project-preview.svg)
+![Genesis — local training, measured learning curves and controlled experiments](docs/images/project-preview.jpg)
 
 ## WHY — Watch learning happen
 
@@ -163,3 +163,5 @@ licensing and AI disclosure.
 An isolated clean install, minimal workflow and all nine experiments were verified.
 [Measured reproduction record](docs/reproduction.json): 71.0 seconds on CPU; maximum
 group-mean difference from original MPS results 1.27×10⁻⁶.
+
+[Public deployment verification](docs/publication.json) · [Live-site screenshot](docs/images/published.jpg)
