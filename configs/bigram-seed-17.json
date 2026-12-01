@@ -1,0 +1,21 @@
+{
+  "data": "data/shakespeare.txt",
+  "model": {
+    "vocab_size": 65,
+    "context": 64,
+    "width": 128,
+    "layers": 2,
+    "heads": 4,
+    "local_window": null,
+    "kind": "bigram"
+  },
+  "seed": 17,
+  "batch_size": 16,
+  "steps": 1200,
+  "eval_every": 150,
+  "eval_batches": 8,
+  "learning_rate": 0.03,
+  "device": "mps",
+  "threads": 4,
+  "sample_tokens": 96
+}

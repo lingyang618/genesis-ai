@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-01",
+  "isolation": {
+    "new_venv": true,
+    "system_site_packages": false,
+    "independent_source_copy": true,
+    "existing_environment_modified": false
+  },
+  "python": "3.13.3",
+  "dependency_install": "passed; requirements-lock.txt installed from PyPI",
+  "pip_check": "passed",
+  "minimal_workflow": {
+    "python_tests": 15,
+    "node_tests": 5,
+    "smoke_steps": 30,
+    "smoke_device": "cpu",
+    "smoke_final_val_loss": 2.6836076974868774,
+    "smoke_snapshot_seconds": 0.41508454200811684,
+    "website": "HTTP startup and real browser verified"
+  },
+  "full_experiment": {
+    "device": "cpu",
+    "runs": 9,
+    "steps_per_run": 1200,
+    "tokens_per_run": 1228800,
+    "stages_verified": 81,
+    "prompt_observations_verified": 162,
+    "wall_seconds": 70.98321733399644,
+    "max_cpu_recorded_vs_recomputed_loss_difference": 0,
+    "summary": {
+      "groups": {
+        "full": {
+          "n": 3,
+          "mean_val_loss": 1.9056493639945984,
+          "sample_sd": 0.007255582871178625,
+          "parameters": 421632,
+          "tokens_per_run": 1228800,
+          "total_seconds": 34.21694954299892,
+          "values": [
+            1.9139676690101624,
+            1.9023549854755402,
+            1.9006254374980927
+          ]
+        },
+        "local": {
+          "n": 3,
+          "mean_val_loss": 1.8713960349559784,
+          "sample_sd": 0.009581931822463996,
+          "parameters": 421632,
+          "tokens_per_run": 1228800,
+          "total_seconds": 34.629594457990606,
+          "values": [
+            1.8651348054409027,
+            1.8824267238378525,
+            1.86662657558918
+          ]
+        },
+        "bigram": {
+          "n": 3,
+          "mean_val_loss": 2.505290766557058,
+          "sample_sd": 0.0016121314546351457,
+          "parameters": 4225,
+          "tokens_per_run": 1228800,
+          "total_seconds": 1.110708042004262,
+          "values": [
+            2.503707468509674,
+            2.506930261850357,
+            2.505234569311142
+          ]
+        }
+      },
+      "paired_seeds": [
+        17,
+        42,
+        123
+      ],
+      "paired_local_minus_full": [
+        -0.019928261637687683,
+        -0.03399886190891266,
+        -0.048832863569259644
+      ],
+      "paired_mean": -0.034253329038619995,
+      "paired_sample_sd": 0.014453981055257215
+    },
+    "max_mean_loss_difference_vs_original_mps": 1.2715657551343185e-06
+  },
+  "code_hashes": {
+    "genesis/__init__.py": "dcf6600a0d39e19268b276813cfcebb356e1da1d7c0dc1ccd6e47813bfbf7c87",
+    "genesis/data.py": "34b35a67d0e386b406970fb06c5dd916eefa74b19c4c71ce3c21b95d42f4f65f",
+    "genesis/model.py": "98001fc3a1ef776422d05019f9b1326accdbc55cef21837d9c40189a07a0e4db",
+    "genesis/train.py": "ebd044cf88ded72b0a6065db5f01973bff9392e99f2725549f41bcc04a20c3c9"
+  },
+  "limits": [
+    "CPU and MPS are not asserted bitwise identical",
+    "One macOS arm64 Python environment; physical phone and screen-reader testing not performed",
+    "Public site keeps the original MPS experiment data"
+  ]
+}

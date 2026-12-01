@@ -1,0 +1,261 @@
+{
+  "format_version": 1,
+  "title": "Genesis — Birth of an AI",
+  "runs": [
+    {
+      "id": "bigram-seed-123",
+      "seed": 123,
+      "variant": "bigram",
+      "file": "runs/bigram-seed-123.json",
+      "sha256": "aa24f1b59ce5514ccad21fc2cd43aa3eb42b0c711c41c586136db5588294adcd",
+      "final_val_loss": 2.5037073493003845,
+      "device": "mps"
+    },
+    {
+      "id": "bigram-seed-17",
+      "seed": 17,
+      "variant": "bigram",
+      "file": "runs/bigram-seed-17.json",
+      "sha256": "8133bc696ca30a5f05b09dada620ed3d56ae5da827f7189f118ee8451c37fcea",
+      "final_val_loss": 2.506930112838745,
+      "device": "mps"
+    },
+    {
+      "id": "bigram-seed-42",
+      "seed": 42,
+      "variant": "bigram",
+      "file": "runs/bigram-seed-42.json",
+      "sha256": "019afdc07406ce800ee3958a2ccc8f563b43d689dd429023a7ef3f7858dab433",
+      "final_val_loss": 2.5052346289157867,
+      "device": "mps"
+    },
+    {
+      "id": "full-seed-123",
+      "seed": 123,
+      "variant": "full",
+      "file": "runs/full-seed-123.json",
+      "sha256": "a1b87a4a6471325902749ed2afa83ca91bdbf621d69c27f7914939d397ec7f84",
+      "final_val_loss": 1.9139676690101624,
+      "device": "mps"
+    },
+    {
+      "id": "full-seed-17",
+      "seed": 17,
+      "variant": "full",
+      "file": "runs/full-seed-17.json",
+      "sha256": "58705ba7f6600c403061d8983a0366f86f1d47efe109ca3b92782b8489981b57",
+      "final_val_loss": 1.9023559540510178,
+      "device": "mps"
+    },
+    {
+      "id": "full-seed-42",
+      "seed": 42,
+      "variant": "full",
+      "file": "runs/full-seed-42.json",
+      "sha256": "a81e3a945aa4bb9f8610f485853284925a6e1ddfd2ee16d633784951850d1f3c",
+      "final_val_loss": 1.9006282836198807,
+      "device": "mps"
+    },
+    {
+      "id": "local-seed-123",
+      "seed": 123,
+      "variant": "local",
+      "file": "runs/local-seed-123.json",
+      "sha256": "6151ad4f333f87ef42ada0af1a18eecf1bd4bc9b5450933b92eb7fccc5258dd9",
+      "final_val_loss": 1.8651349991559982,
+      "device": "mps"
+    },
+    {
+      "id": "local-seed-17",
+      "seed": 17,
+      "variant": "local",
+      "file": "runs/local-seed-17.json",
+      "sha256": "7d0e7b8b8745a4d8ba447ad17b0466e49b9ac501919dec33b16dd5b863a4a6a1",
+      "final_val_loss": 1.8824267834424973,
+      "device": "mps"
+    },
+    {
+      "id": "local-seed-42",
+      "seed": 42,
+      "variant": "local",
+      "file": "runs/local-seed-42.json",
+      "sha256": "db4b2703e459da0513c2412d644a1be9c3f632538bba1027000ecfa7d9f828d1",
+      "final_val_loss": 1.866626724600792,
+      "device": "mps"
+    }
+  ],
+  "summary": {
+    "groups": {
+      "full": {
+        "n": 3,
+        "mean_val_loss": 1.9056506355603535,
+        "sample_sd": 0.007254377666870168,
+        "parameters": 421632,
+        "tokens_per_run": 1228800,
+        "total_seconds": 44.61801216598542,
+        "values": [
+          1.9139676690101624,
+          1.9023559540510178,
+          1.9006282836198807
+        ]
+      },
+      "local": {
+        "n": 3,
+        "mean_val_loss": 1.8713961690664291,
+        "sample_sd": 0.009581865754423909,
+        "parameters": 421632,
+        "tokens_per_run": 1228800,
+        "total_seconds": 42.239547625009436,
+        "values": [
+          1.8651349991559982,
+          1.8824267834424973,
+          1.866626724600792
+        ]
+      },
+      "bigram": {
+        "n": 3,
+        "mean_val_loss": 2.5052906970183053,
+        "sample_sd": 0.0016121131877559539,
+        "parameters": 4225,
+        "tokens_per_run": 1228800,
+        "total_seconds": 5.05370170797687,
+        "values": [
+          2.5037073493003845,
+          2.506930112838745,
+          2.5052346289157867
+        ]
+      }
+    },
+    "paired_seeds": [
+      17,
+      42,
+      123
+    ],
+    "paired_local_minus_full": [
+      -0.019929170608520508,
+      -0.034001559019088745,
+      -0.048832669854164124
+    ],
+    "paired_mean": -0.03425446649392446,
+    "paired_sample_sd": 0.014453409245013824
+  },
+  "corpus": {
+    "name": "Tiny Shakespeare",
+    "source_url": "https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt",
+    "sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+    "bytes": 1115394,
+    "characters": 1115394,
+    "retrieved_date": "2026-12-01",
+    "upstream_license_declaration": "MIT",
+    "license_source": "https://github.com/karpathy/char-rnn/blob/master/Readme.md#license",
+    "content": "Shakespeare dramatic texts; public-domain source works. Upstream does not provide a separate corpus-specific license.",
+    "split_index": 1003854
+  },
+  "checkpoint_files": {
+    "runs/final/bigram-seed-123/step-000000.pt": "4357278f6784a7c3b4b9ebbd5228699ea971715c25cd6f412fece64515eef56b",
+    "runs/final/bigram-seed-123/step-000150.pt": "62f1684ab1617a7f85ad5504d2cc3e1e79f822a65452817047eae70649bdaa6b",
+    "runs/final/bigram-seed-123/step-000300.pt": "de2b8ff36339c4b5004d314fa7daf2818cd061df11c9f15012122319b534ee44",
+    "runs/final/bigram-seed-123/step-000450.pt": "f1509fba0efd94caaec1df9c36e59bd50615b90240e1265d98f11fac4c1cf777",
+    "runs/final/bigram-seed-123/step-000600.pt": "27659f5a37a64d5114b31866a648b26b2e998ee46b5194d1bdc445b164842249",
+    "runs/final/bigram-seed-123/step-000750.pt": "90500ca033722c30555ed56d1ee588c05371a043a5b0d8b72f2277efca375c69",
+    "runs/final/bigram-seed-123/step-000900.pt": "e20be9b2f2d5fd1276996025686dd323e798364ed11d48b60986d2b33a21ea86",
+    "runs/final/bigram-seed-123/step-001050.pt": "ba28ee99fc17d163e0c276b3b256355e20fb70aae17b821a43990c9556872f77",
+    "runs/final/bigram-seed-123/step-001200.pt": "dd34030128a327b1deeec7859126068ce553183261791acee5afafc416899077",
+    "docs/data/raw/bigram-seed-123.json": "7b3386a05911a3570ff2b33326780f2221483b5138927c2580e4c7f4582709d5",
+    "runs/final/bigram-seed-17/step-000000.pt": "5d087712238c9b6542b8f59f80ab5beda0a9b8ed6a8a38c38de35b6a28a874c8",
+    "runs/final/bigram-seed-17/step-000150.pt": "a670c0a8d1ea80b7183bbbb0dcf336c1afa2eaffff0cbcd3e829680f0acede3a",
+    "runs/final/bigram-seed-17/step-000300.pt": "082d0da357697ba0410ea24206cf01ffa37fe09f04ccb25d93c7c0c60a7d6749",
+    "runs/final/bigram-seed-17/step-000450.pt": "2dfe4ea3777d8fe2252ba76bf4aaa72aeb8f5ca71e2736f9a31a7d64ef3e8a34",
+    "runs/final/bigram-seed-17/step-000600.pt": "e2e677f4494d050c6ed655f30dc31fb154e1228835b80f30dce177a73ac5142e",
+    "runs/final/bigram-seed-17/step-000750.pt": "3b4334f20b9cd8d356002a352ff6ed1b6e23b0d62781cd90752f0c7e45c02c59",
+    "runs/final/bigram-seed-17/step-000900.pt": "a7db6641ba6ce48bfdc0598a8b759ac074f36f10212e5afb065547625c72d026",
+    "runs/final/bigram-seed-17/step-001050.pt": "327d13c041d09af010919f79782a144adacf5508a82cfc70cb720106ddd18c9e",
+    "runs/final/bigram-seed-17/step-001200.pt": "2a5f65010fbae663716870020b2d20df53350a5dbc587967554dbd1e92c50974",
+    "docs/data/raw/bigram-seed-17.json": "c1c3b19c3a552090988934671a849c4436a6fc392ee19dacc4d7bf9a59984958",
+    "runs/final/bigram-seed-42/step-000000.pt": "046305b71530abec9ab33461b108d7e841cb79bc2f47f99c31f41e64969403a4",
+    "runs/final/bigram-seed-42/step-000150.pt": "26289c492c352ce3b61e9122d16142accf3de776f9a9ae6e282274183f458373",
+    "runs/final/bigram-seed-42/step-000300.pt": "4b29ab62c7b6957c7f07e442bc3cb1eba100a8870492403e4d0244a1f9ae62f4",
+    "runs/final/bigram-seed-42/step-000450.pt": "c4dc8cbe373071f26f436b1042c23a6aa0f204123dc2fe577acae5fb6c2e245e",
+    "runs/final/bigram-seed-42/step-000600.pt": "8bc756dda3f8f6c0f67dae4bbea5f05baec6fcc336502f2000e3b48a24dca059",
+    "runs/final/bigram-seed-42/step-000750.pt": "c02edf07798e038c9db05ea5ea5d31a3e6844a30f12e9a9c939135ad6e0261cb",
+    "runs/final/bigram-seed-42/step-000900.pt": "670d8d971eac6877b8cae47d800bd7fce5d3445a9dd47a9d6d13799318212c67",
+    "runs/final/bigram-seed-42/step-001050.pt": "ce80ac2363e7a025e50853d99c84b23fb0683a9e8f79eac38094be1c2c6b0c4e",
+    "runs/final/bigram-seed-42/step-001200.pt": "43cf8ad83001b08708c6f9589551e6245f6edc2fd8e34902df81bfd164d4c9e6",
+    "docs/data/raw/bigram-seed-42.json": "caaed3e5dce23726af076fc69a76f712799911c49b5b46f6ee03c8068db7305f",
+    "runs/final/full-seed-123/step-000000.pt": "a83981cdda088dfeb6ec4279cc156783955453ca4afadc84ebef19860f369882",
+    "runs/final/full-seed-123/step-000150.pt": "51732da266ccc636b0cbb08c3c2aaa2c0a0b294d3e7a0cb3cc5e6c6c8bf6bf26",
+    "runs/final/full-seed-123/step-000300.pt": "86f050542a417ba7dc4a242267b18a710e3f2dd004615840b25cc49f14c363be",
+    "runs/final/full-seed-123/step-000450.pt": "35bec544279976b131b8fb9e450c36c8059176c9cf3d44aae056705e7ae769ba",
+    "runs/final/full-seed-123/step-000600.pt": "a6e3920a31ef09c554d627c0fde4ae61b3e2258a1bc759cd92a2223606bc769d",
+    "runs/final/full-seed-123/step-000750.pt": "3fe67a4f23196ef1c0500c94218a3363e91fdb049d95cc392ee5d90cdaf1b9a4",
+    "runs/final/full-seed-123/step-000900.pt": "cc536a9b3d78cbf84e4f1093f14f2394a8b6430440e9891a47b77f6c454311e4",
+    "runs/final/full-seed-123/step-001050.pt": "5b9e1c0fdf6300d7eced16d121dde879342160517a3ed1a9b8af0e000f5332a4",
+    "runs/final/full-seed-123/step-001200.pt": "72a21b46ee6e081073c8abe119ca33f1fca5cc1819594047576e9eb88e43a80d",
+    "docs/data/raw/full-seed-123.json": "24cd47f822032baa61248b6dc9d827a8846a7989e2ea03f1fa810ac5a580dd7d",
+    "runs/final/full-seed-17/step-000000.pt": "c23fcf73058cae0374d7f3a116817420a7fab4345b00409daf61545351eaa3b4",
+    "runs/final/full-seed-17/step-000150.pt": "095bcf42b90f7ad2b4b37b4c8e1ad3adfac6ecf065658b3db5a8a10c79ac1425",
+    "runs/final/full-seed-17/step-000300.pt": "57e368486878f387c352978facceea5ca520ca796df12f1efdb1da2418a69636",
+    "runs/final/full-seed-17/step-000450.pt": "40909ef428eea7ca1d7be5b745cff592f76c99f547ee2aa441cf48a3d4bfb772",
+    "runs/final/full-seed-17/step-000600.pt": "06ab4d519a4a94f87d2de2e0ee683e7c68243f2981f90502cc3d6467a8ef150e",
+    "runs/final/full-seed-17/step-000750.pt": "ca22a35cb140f6baa85297a44791b0992b0107cc48ddc734b2587903e0d7fa5f",
+    "runs/final/full-seed-17/step-000900.pt": "fb6a0223afc528736cb3c1f3ef567d8fc37f8b6938650382ee18684186bc9a4a",
+    "runs/final/full-seed-17/step-001050.pt": "ee49912d2177b05f0c16feb4ceb99264bcc34c53fe6fbb5c81def75b668c94d6",
+    "runs/final/full-seed-17/step-001200.pt": "52dfe23342e2db9e794a959b04d377e0c63783d1de3a63e17c2ab8c92f22105d",
+    "docs/data/raw/full-seed-17.json": "1d13d2d67633bc4b3593cf4451ee299f0618763f3dfe4bc90f0996a52c54f836",
+    "runs/final/full-seed-42/step-000000.pt": "d5f9744e83e671a254419aa7a0fcdfe25b9a25fbfe4b8937b74c8e3059fe3535",
+    "runs/final/full-seed-42/step-000150.pt": "d177119d21f0c3196d455a7af7f7fca9d6502977d1863a950278565fd2141681",
+    "runs/final/full-seed-42/step-000300.pt": "d917537624be2b07db5d75bef9311bafbbf30bc019a00bd6a5832692790b80c9",
+    "runs/final/full-seed-42/step-000450.pt": "0aef0f42b135891f77fec23e49dd37bfd828eedecccf0fc2181e1e639fac5351",
+    "runs/final/full-seed-42/step-000600.pt": "76bfdcde6dc85bda5a64a31ba894b946b2db54bf0480c259df4ba1dc0863f409",
+    "runs/final/full-seed-42/step-000750.pt": "4a103b460297c78cbdf2a229e82b120882db95d8054ae45d59f22096f0d71e6b",
+    "runs/final/full-seed-42/step-000900.pt": "63b677c64599481e2f565a6cf4e5e9db943ef3ed4df05025a3584c6b7aed6b19",
+    "runs/final/full-seed-42/step-001050.pt": "2c9e7bfb99cf9030580dd508a35c697d7f09e567717512cd2d0b5c279141b2e9",
+    "runs/final/full-seed-42/step-001200.pt": "541f411c7d9c3a7a4d3d713901e17b66f1f07dfcc57a323453f3adf8f00bbb62",
+    "docs/data/raw/full-seed-42.json": "bab9cc8426c7cb7c6985ba3a4d03afa75f1211229da21ac9022356a609128f0e",
+    "runs/final/local-seed-123/step-000000.pt": "91d17b5bd424db65ccf9d2fc58ffe25649a323a7a15718632aaa5fa46ab426f0",
+    "runs/final/local-seed-123/step-000150.pt": "f9ca01ae1c84586b1c52f6a43e89d748b8078b906fcccef3aa2369fbbac68d97",
+    "runs/final/local-seed-123/step-000300.pt": "93616d76a7988377808397bc4af7c27da95ab605690d347daa2303999547c24b",
+    "runs/final/local-seed-123/step-000450.pt": "2fcaaf7f1d55ff485d96bd278d7a71e53d0702f8bdf63c890570318380e07916",
+    "runs/final/local-seed-123/step-000600.pt": "a489b1258955647e682b696b17e1e12c5f9c90c946efb7dc89cf21fa5a977629",
+    "runs/final/local-seed-123/step-000750.pt": "86993cd753c8ce1d01899c75bed8d1dd3766dbeb3982a1eca949857026020230",
+    "runs/final/local-seed-123/step-000900.pt": "7d72d79abd56e3dfae705f23271c86e531fdffbe6302588121a545411f11d7b4",
+    "runs/final/local-seed-123/step-001050.pt": "47d5f4e17d52b1eaefdc67c3bc296d96ff8636751dd9ef5a8a052352d95b136e",
+    "runs/final/local-seed-123/step-001200.pt": "162414ddc31e56331d2e19f4c83af91294738acacafb5ec508b528bfd4ee04f8",
+    "docs/data/raw/local-seed-123.json": "375bb423317f4d98c85692363d666748d064920892978eecbe60ca354f887820",
+    "runs/final/local-seed-17/step-000000.pt": "54bfe7df5b3d32dae42f01dffbab57b69e4d4a0bd7d4a498462d040c062d31d0",
+    "runs/final/local-seed-17/step-000150.pt": "d3e9e01f580566874d969b8457078a556c6b4199f42d17d17d25d7fca383e1ce",
+    "runs/final/local-seed-17/step-000300.pt": "85676fbf24b5b0e5cf1ab037d15e38b81abf26073ca94e302aee98b1271b94c5",
+    "runs/final/local-seed-17/step-000450.pt": "0bca1363618c63cb437eb5df43442545cf57da53b08091f5fd4b82d1e81a2820",
+    "runs/final/local-seed-17/step-000600.pt": "4fbcf5f8512a5b15572c00b684c4c840041ad5f07545633f7905df44df55de1b",
+    "runs/final/local-seed-17/step-000750.pt": "9c1d14767e293f349243961eb416398074be8dca6d4846184b0a3684596872b3",
+    "runs/final/local-seed-17/step-000900.pt": "59b6baf6ede091fc5b4e56320601ba37b6e0f6dfb5c60f60161c78ccb9e4d525",
+    "runs/final/local-seed-17/step-001050.pt": "697fad6c7e44c3d13670a00c1ade81f5ac332712162a13e0413252dbe08a2083",
+    "runs/final/local-seed-17/step-001200.pt": "4e1b39448de37312a1c752d83339179b6e02c3f66ffc45a5206a08d7be5f2b4b",
+    "docs/data/raw/local-seed-17.json": "842dfeee41e7a7744b957cd2464ce75d1e525f76733ea21a681a9e49783c16ce",
+    "runs/final/local-seed-42/step-000000.pt": "ae57a352d2f449eeeefb71d6932d3220192a7d0142daa8e7ea65b269b865ac56",
+    "runs/final/local-seed-42/step-000150.pt": "f17e2af159c518062d642df2e993b90645252a688f838a1cd08374613ce5eb5a",
+    "runs/final/local-seed-42/step-000300.pt": "def8750ea2cd6d5ac594ed18873bf92117693e7edfb761d028b4f0ecfdc252d4",
+    "runs/final/local-seed-42/step-000450.pt": "548eeeee10f5c77f444766b65a052224732dac8fb1dc10854ccb32f41d2f8540",
+    "runs/final/local-seed-42/step-000600.pt": "45d102ed23ceaffe6d6e678c5de455b9473d0c73d08e30f9194231e8b6a57b53",
+    "runs/final/local-seed-42/step-000750.pt": "801cf5460828f828b4295e4f66d8a52c2502b84d146253cfb82f538703222a2c",
+    "runs/final/local-seed-42/step-000900.pt": "6d7028df01e8228076642580ca4506bbdd6917620a957086d3031d615fcb4675",
+    "runs/final/local-seed-42/step-001050.pt": "873ea5a8bdda2fe1dfd89c60b794491c808cdc4efd70787ead8f60cb4844a534",
+    "runs/final/local-seed-42/step-001200.pt": "03f8cd5311a9a24c941df303125a53fa7b547c6e0b71bf476de0d2e981bae3b7",
+    "docs/data/raw/local-seed-42.json": "6a5d3e908a850b0dfd319f050b4db884334b19b95e5d6242c1d37ab730c4d21a"
+  },
+  "attention_notice": "Actual CPU activations from saved checkpoint weights. Training device recorded per run. Fixed prompts only; no browser inference.",
+  "execution": {
+    "wall_seconds": 93.06737837499531,
+    "runs": [
+      "full-seed-17",
+      "local-seed-17",
+      "bigram-seed-17",
+      "full-seed-42",
+      "local-seed-42",
+      "bigram-seed-42",
+      "full-seed-123",
+      "local-seed-123",
+      "bigram-seed-123"
+    ]
+  }
+}
